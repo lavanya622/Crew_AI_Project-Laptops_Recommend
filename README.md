@@ -207,6 +207,12 @@ Activate it:
 ```bash
 conda activate crewai
 ```
+or
+```using this method also create environment```
+python -m venv your_create_environment
+``` create the new environment```
+your_create_environment\Scripts\activate
+``` activate```
 ### 3. Install Backend Dependencies
 
 Navigate to the backend folder:
@@ -234,11 +240,6 @@ GEMINI_API_KEY=your_gemini_api_key
 OPENAI_API_KEY=your_openai_api_key
 NVIDIA_API_KEY=your_nvidia_api_key
 ```
-
-⚠️ **Important:** Never upload your `.env` file or API keys to GitHub.
-
-The `.env` file is ignored using `.gitignore`.
-
 ---
 
 ## ▶️ Running the Backend
@@ -409,9 +410,12 @@ Possible future enhancements include:
 
 **Lavanya Guntupalli**
 
+ **Github** : [@lavanya622](https://github.com/lavanya622)
+
 AI Laptop Recommendation System built using **CrewAI + FastAPI + Python**.
 
 ---
+
 
 ## ⭐ Support
 
